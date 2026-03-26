@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+
+# SQLite
+*.db
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# User files
+*.user
+*.suo
