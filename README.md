@@ -1,6 +1,15 @@
 # API de Pedidos
 
-API REST desenvolvida em ASP.NET Core (.NET 8) para gerenciamento de pedidos, conforme solicitado no case técnico.
+API REST desenvolvida em ASP.NET Core (.NET 8) para gerenciamento de pedidos.
+
+## 🚀 Como rodar o projeto
+
+1. **Clonar o repositório**
+   ```b
+   git clone https://github.com/matematica1614/pedidos-api-case.git
+   cd pedidos-api-case
+   cd API
+   dotnet run
 
 ## Tecnologias
 - ASP.NET Core Web API
