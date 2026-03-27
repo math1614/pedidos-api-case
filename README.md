@@ -6,7 +6,7 @@ API REST desenvolvida em ASP.NET Core (.NET 8) para gerenciamento de pedidos.
 
 1. **Clonar o repositório**
    ```b
-   git clone https://github.com/matematica1614/pedidos-api-case.git
+   git clone https://github.com/math1614/pedidos-api-case.git
    cd pedidos-api-case
    cd API
    dotnet run
