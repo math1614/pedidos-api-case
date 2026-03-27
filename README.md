@@ -11,8 +11,6 @@ API REST desenvolvida em ASP.NET Core (.NET 8) para gerenciamento de pedidos.
    cd API
    dotnet run
 
-   dotnet watch run #se achar melhor
-
 ## Tecnologias
 - ASP.NET Core Web API
 - Entity Framework Core
